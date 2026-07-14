@@ -1,0 +1,16 @@
+{
+  "name": "western-chess-browser-game",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node ./scripts/dev-server.mjs",
+    "build": "tsc -p tsconfig.app.json",
+    "test": "tsc -p tsconfig.app.json && node ./dist/chessLogic.test.js"
+  },
+  "dependencies": {
+    "chess.js": "^1.4.0",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {}
+}
